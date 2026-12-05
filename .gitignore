@@ -1,0 +1,19 @@
+# Build outputs
+target/
+commitmates-backend/target/
+node_modules/
+commitmates-frontend/node_modules/
+dist/
+dist-ssr/
+logs/
+*.log
+
+# IDEs
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
